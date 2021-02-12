@@ -7,7 +7,6 @@ Dependancies:
 
 - Vault
 - Luckperms
-`
 
 
 Commands:
@@ -23,7 +22,6 @@ Commands:
 - /lpsr help <page number>
 - /lpsr reload
 - /lpsr info
-`
 
 Permissions:
 
@@ -31,7 +29,6 @@ Permissions:
 - setrank.admin* ( To reload the config itself )
 - createrank.* ( Required to create & Delete ranks. )
 - addperm.* ( Required to add permissions to a rank. )
-`
 
 Support Discord Server:
 
