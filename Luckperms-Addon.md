@@ -15,8 +15,8 @@ Commands:
 - /setprefix (player) (prefix) ( Color codes are supported. )
 - /createrank (rank)
 - /deleterank (rank)
-- /addperm (rank) <permission)
-- /deleteperm (rank) <permission)
+- /addperm (rank) (permission)
+- /deleteperm (rank) (permission)
 - /lpsr
 - /lpsr help (page number)
 - /lpsr reload
