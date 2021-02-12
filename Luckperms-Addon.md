@@ -29,7 +29,6 @@ Commands:
 
 Permissions:
 
-`
 - setrank.* ( To use the plugin itself. )
 - setrank.admin* ( To reload the config itself )
 - createrank.* ( Required to create & Delete ranks. )
