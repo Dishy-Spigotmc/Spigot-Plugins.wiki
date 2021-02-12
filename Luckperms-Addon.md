@@ -5,7 +5,6 @@ LuckPerms has always been a simplified way of setting ranks creating groups and 
 
 Dependancies:
 
-`
 - Vault
 - Luckperms
 `
@@ -13,7 +12,6 @@ Dependancies:
 
 Commands:
 
-`
 /setrank <player> <rank> ( Must be created or else it will just say a flat out message saying you set it even though u haven't created it. )
 /setprefix <player> <prefix> ( Color codes are supported. )
 /createrank <rank>
